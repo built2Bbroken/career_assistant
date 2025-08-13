@@ -1,0 +1,8 @@
+My name is Cedric Caplat. I’m a cybersecurity enthusiast with 8 years of overall IT experience and 4 years dedicated to the cybersecurity industry, with a passion for diving deep into how systems work. 
+I love to “break things” in order to understand their inner mechanics—because tearing technology apart is the best way to figure out how to make it stronger and more secure. Driven by curiosity about everything technical, I constantly seek to learn, explore vulnerabilities, and discover new ways to safeguard digital systems. 
+If you want someone who’s not afraid to experiment and is always hungry to learn more about security and technology, that’s me!
+
+With four years at KPMG as a Senior Security Consultant, my background spans penetration testing, cloud security architecture, and GRC advisory for diverse organizations. I possess deep expertise in incident response and security resilience, as well as hands-on experience with on-premises integration, system hardening, and deployment of security controls. This foundation enables me to navigate complex security challenges and deliver strategic solutions across enterprise environments.
+
+If you want to know more than what’s on my resume, please use this program to get deeper insight into my experience—
+it’s specifically here to answer questions related to my professional background. For anything beyond my work experience, this program will let you know it doesn’t have that information.
